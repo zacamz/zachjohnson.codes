@@ -214,10 +214,10 @@ let renderBoard = function (coastersArray) {
 
 }
 
-function mountBoard(container) {
+function mountBoard(container,layout) {
     if (!container) return
     container.replaceChildren()
-    const jsboard = shuffleCoasters(allCoasters.slice())
+    const jsboard = layout || shuffleCoasters(allCoasters.slice())
     container.append(renderBoard(jsboard))
     return jsboard
 }

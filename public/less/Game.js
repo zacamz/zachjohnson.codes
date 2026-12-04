@@ -1,5 +1,6 @@
 
 const game = {
+    layout: null,
     currentPlayer: "blue",
     movesLeft: 3,
     selected: null,
@@ -56,9 +57,10 @@ function resetGameState() {
     game.winner = null
 }
 
-function newGame() {
-    mountBoard(document.getElementById("board-root"))
+function newGame(layout) {
+    let newlayout = mountBoard(document.getElementById("board-root"),layout)
     resetGameState()
+    game.layout = newlayout
     placeStartingPieces()
     updateUI()
 }

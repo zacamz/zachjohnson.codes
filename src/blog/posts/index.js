@@ -1,6 +1,7 @@
 
 import CleaningMethod from "./Cleaning Method";
 import Experimart from "./Experimart";
+import DelayedGratification from "./Delayed Gratification";
 
 const posts = [
     {
@@ -14,6 +15,12 @@ const posts = [
     title: "Experimart",
     date: "2026-08-28",
     component: Experimart,
+  },
+  {
+    slug: "Delayed-Gratification",
+    title: "Delayed Gratification",
+    date: "2026-12-01",
+    component: DelayedGratification,
   },
 ];
 
