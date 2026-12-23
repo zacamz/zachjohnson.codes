@@ -21,6 +21,7 @@ import GoingPlaces from './pages/GoingPlaces';
 import Blog from './pages/Blog';
 import CoolSites from './pages/CoolSites';
 import Less from './pages/Less';
+import BecknerBattleship from './pages/BecknerBattleship';
 
 function App() {
   return (
@@ -48,6 +49,7 @@ function App() {
         <Route path='Projects' element={<Projects />}/>
         <Route path='CoolSites' element={<CoolSites />}/>
         <Route path='Less' element={<Less />}/>
+        <Route path='Beckner' element={<BecknerBattleship />}/>
       </Routes>
     </div>
   );
