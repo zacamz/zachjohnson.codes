@@ -23,6 +23,13 @@ const projects = [
       "A growing project around the good news that comes from the soil — sharing the work, people, and stories behind local food.",
     tags: ["farming", "community", "in progress"],
   },
+  {
+    title: "Zach and Brianna Wedding Page",
+    url: "https://zachandbrianna.com",
+    description:
+      "A Simple Landingpage/RSVP/Registry/Photo uploader for our wedding!",
+    tags: ["wedding", "love", "gifts"],
+  },
 ];
 
 function Projects() {
